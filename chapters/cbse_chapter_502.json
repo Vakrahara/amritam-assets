@@ -1,0 +1,453 @@
+{
+  "chapterNumber": 2,
+  "title": "बुद्धिर्बलवती सदा",
+  "verses": [
+    {
+      "sanskrit": "द्वितीयः पाठः। बुद्धिर्बलवती सदा।",
+      "hindiTranslation": "दूसरा पाठ। बुद्धि हमेशा बलवान होती है।",
+      "englishTranslation": "Chapter Two. Intellect is always powerful.",
+      "wordRefs": [
+        "द्वितीयः",
+        "पाठः",
+        "बुद्धिर्बलवती",
+        "सदा"
+      ]
+    },
+    {
+      "sanskrit": "प्रस्तुतः पाठः \"शुकसप्ततिः\" इति कथाग्रन्थात् सम्पादनं कृत्वा संगृहीतोऽस्ति।",
+      "hindiTranslation": "प्रस्तुत पाठ \"शुकसप्तति\" नामक कथाग्रंथ से सम्पादित कर संकलित किया गया है।",
+      "englishTranslation": "The present chapter is compiled by editing the storybook named \"Shukasaptati\".",
+      "wordRefs": [
+        "प्रस्तुतः",
+        "पाठः",
+        "शुकसप्ततिः",
+        "इति",
+        "कथाग्रन्थात्",
+        "सम्पादनं",
+        "कृत्वा",
+        "संगृहीतोऽस्ति"
+      ]
+    },
+    {
+      "sanskrit": "अत्र पाठांशे स्वलघुपुत्राभ्यां सह काननमार्गेण पितृगृहं प्रति गच्छन्त्याः बुद्धिमतीतिनाम्न्याः महिलायाः मतिकौशलं प्रदर्शितं वर्तते।",
+      "hindiTranslation": "इस पाठांश में अपने दो छोटे पुत्रों के साथ जंगल के रास्ते से पिता के घर जाती हुई बुद्धिमती नामक महिला के बुद्धिकौशल को प्रदर्शित किया गया है।",
+      "englishTranslation": "In this lesson excerpt, the intellectual skill of a woman named Buddhimati, going towards her father's house through the forest path with her two small sons, is displayed.",
+      "wordRefs": [
+        "अत्र",
+        "पाठांशे",
+        "स्वलघुपुत्राभ्यां",
+        "सह",
+        "काननमार्गेण",
+        "पितृगृहं",
+        "प्रति",
+        "गच्छन्त्याः",
+        "बुद्धिमतीतिनाम्न्याः",
+        "महिलायाः",
+        "मतिकौशलं",
+        "प्रदर्शितं",
+        "वर्तते"
+      ]
+    },
+    {
+      "sanskrit": "सा पुरतः समागतं सिंहमपि भीतिमुत्पाद्य ततः निवारयति।",
+      "hindiTranslation": "वह सामने आए हुए शेर को भी डराकर वहाँ से भगा देती है।",
+      "englishTranslation": "She scares away even a lion that has come in front of her by creating fear in it.",
+      "wordRefs": [
+        "सा",
+        "पुरतः",
+        "समागतं",
+        "सिंहमपि",
+        "भीतिमुत्पाद्य",
+        "ततः",
+        "निवारयति"
+      ]
+    },
+    {
+      "sanskrit": "इयं कथा नीतिनिपुणयोः शुकसारिकयोः संवादमाध्यमेन सद्वृत्तेः विकासार्थं प्रेरयति।",
+      "hindiTranslation": "यह कथा नीति-निपुण तोता और मैना के संवाद के माध्यम से सद्व्यवहार के विकास के लिए प्रेरित करती है।",
+      "englishTranslation": "This story inspires the development of good conduct through the medium of the dialogue between the policy-expert parrot and mynah.",
+      "wordRefs": [
+        "इयं",
+        "कथा",
+        "नीतिनिपुणयोः",
+        "शुकसारिकयोः",
+        "संवादमाध्यमेन",
+        "सद्वृत्तेः",
+        "विकासार्थं",
+        "प्रेरयति"
+      ]
+    },
+    {
+      "sanskrit": "अस्ति देउलाख्यो ग्रामः।",
+      "hindiTranslation": "देउल नामक एक गाँव है।",
+      "englishTranslation": "There is a village named Deula.",
+      "wordRefs": [
+        "अस्ति",
+        "देउलाख्यो",
+        "ग्रामः"
+      ]
+    },
+    {
+      "sanskrit": "तत्र राजसिंहः नाम राजपुत्रः वसति स्म।",
+      "hindiTranslation": "वहाँ राजसिंह नाम का राजपुत्र रहता था।",
+      "englishTranslation": "There lived a prince named Rajasingh.",
+      "wordRefs": [
+        "तत्र",
+        "राजसिंहः",
+        "नाम",
+        "राजपुत्रः",
+        "वसति",
+        "स्म"
+      ]
+    },
+    {
+      "sanskrit": "एकदा केनापि आवश्यककार्येण तस्य भार्या बुद्धिमती पुत्रद्वयोपेता पितुर्गृहं प्रति चलिता।",
+      "hindiTranslation": "एक बार किसी आवश्यक कार्य से उसकी पत्नी बुद्धिमती अपने दोनों पुत्रों के साथ पिता के घर की ओर चल पड़ी।",
+      "englishTranslation": "Once, due to some essential work, his wife Buddhimati set out towards her father's house along with her two sons.",
+      "wordRefs": [
+        "एकदा",
+        "केनापि",
+        "आवश्यककार्येण",
+        "तस्य",
+        "भार्या",
+        "बुद्धिमती",
+        "पुत्रद्वयोपेता",
+        "पितुर्गृहं",
+        "प्रति",
+        "चलिता"
+      ]
+    },
+    {
+      "sanskrit": "मार्गे गहनकानने सा एकं व्याघ्रं ददर्श।",
+      "hindiTranslation": "रास्ते में घने जंगल में उसने एक बाघ देखा।",
+      "englishTranslation": "On the way, in a dense forest, she saw a tiger.",
+      "wordRefs": [
+        "मार्गे",
+        "गहनकानने",
+        "सा",
+        "एकं",
+        "व्याघ्रं",
+        "ददर्श"
+      ]
+    },
+    {
+      "sanskrit": "सा व्याघ्रमागच्छन्तं दृष्ट्वा धाष्ट्र्य्यात् पुत्रौ चपेटया प्रहृत्य जगाद - \"कथमेकैकशो व्याघ्रभक्षणाय कलहं कुरुथः?",
+      "hindiTranslation": "उसने बाघ को आते हुए देखकर ढिठाई (धृष्टता) से दोनों पुत्रों को थप्पड़ मारकर कहा - \"एक-एक करके बाघ खाने के लिए क्यों झगड़ा कर रहे हो?",
+      "englishTranslation": "Seeing the tiger approaching, she audaciously slapped her two sons and said - \"Why are you quarreling to eat the tiger one by one?",
+      "wordRefs": [
+        "सा",
+        "व्याघ्रमागच्छन्तं",
+        "दृष्ट्वा",
+        "धाष्ट्र्य्यात्",
+        "पुत्रौ",
+        "चपेटया",
+        "प्रहृत्य",
+        "जगाद",
+        "कथमेकैकशो",
+        "व्याघ्रभक्षणाय",
+        "कलहं",
+        "कुरुथः"
+      ]
+    },
+    {
+      "sanskrit": "अयमेकस्तावद्विभज्य भुज्यताम्। पश्चाद् अन्यो द्वितीयः कश्चिल्लक्ष्यते।\"",
+      "hindiTranslation": "अभी यह एक ही है, इसे बाँटकर खा लो। बाद में कोई दूसरा ढूँढा जाएगा।\"",
+      "englishTranslation": "For now, this is only one, divide and eat it. Later, some other second one will be looked for.\"",
+      "wordRefs": [
+        "अयमेकस्तावद्विभज्य",
+        "भुज्यताम्",
+        "पश्चाद्",
+        "अन्यो",
+        "द्वितीयः",
+        "कश्चिल्लक्ष्यते"
+      ]
+    },
+    {
+      "sanskrit": "इति श्रुत्वा व्याघ्रमारी काचिदियमिति मत्वा व्याघ्रो भयाकुलचित्तो नष्टः।",
+      "hindiTranslation": "यह सुनकर, यह कोई 'बाघ मारने वाली' (व्याघ्रमारी) है, ऐसा मानकर बाघ डर से घबराए हुए मन वाला होकर भाग गया।",
+      "englishTranslation": "Hearing this, thinking that this is some 'tiger-killer', the tiger ran away with a terrified mind.",
+      "wordRefs": [
+        "इति",
+        "श्रुत्वा",
+        "व्याघ्रमारी",
+        "काचिदियमिति",
+        "मत्वा",
+        "व्याघ्रो",
+        "भयाकुलचित्तो",
+        "नष्टः"
+      ]
+    },
+    {
+      "sanskrit": "निजबुद्ध्या विमुक्ता सा भयाद् व्याघ्रस्य भामिनी। अन्योऽपि बुद्धिमाँल्लोके मुच्यते महतो भयात् ।।",
+      "hindiTranslation": "वह रूपवती स्त्री अपनी बुद्धि से बाघ के डर से मुक्त हो गई। संसार में अन्य बुद्धिमान भी (अपनी बुद्धि से) बड़े डर से मुक्त हो जाते हैं।",
+      "englishTranslation": "That beautiful woman was freed from the fear of the tiger by her own intellect. Any other intelligent person in the world is also freed from great fear (by intellect).",
+      "wordRefs": [
+        "निजबुद्ध्या",
+        "विमुक्ता",
+        "सा",
+        "भयाद्",
+        "व्याघ्रस्य",
+        "भामिनी",
+        "अन्योऽपि",
+        "बुद्धिमाँल्लोके",
+        "मुच्यते",
+        "महतो",
+        "भयात्"
+      ]
+    },
+    {
+      "sanskrit": "भयाकुलं व्याघ्रं दृष्ट्वा कश्चित् धूर्तः शृगालः हसन्नाह- \"भवान् कुतः भयात् पलायितः?\"",
+      "hindiTranslation": "डरे हुए बाघ को देखकर किसी धूर्त सियार ने हँसते हुए कहा- \"आप डर के कारण कहाँ से भागे जा रहे हैं?\"",
+      "englishTranslation": "Seeing the terrified tiger, a certain cunning jackal laughed and said- \"From where have you fled out of fear?\"",
+      "wordRefs": [
+        "भयाकुलं",
+        "व्याघ्रं",
+        "दृष्ट्वा",
+        "कश्चित्",
+        "धूर्तः",
+        "शृगालः",
+        "हसन्नाह",
+        "भवान्",
+        "कुतः",
+        "भयात्",
+        "पलायितः"
+      ]
+    },
+    {
+      "sanskrit": "व्याघ्रः- गच्छ, गच्छ जम्बुक ! त्वमपि कञ्चिद् गूढप्रदेशम्।",
+      "hindiTranslation": "बाघ: जाओ, जाओ सियार! तुम भी किसी गुप्त स्थान (छिपने की जगह) पर चले जाओ।",
+      "englishTranslation": "Tiger: Go, go jackal! You too go to some hidden place.",
+      "wordRefs": [
+        "व्याघ्रः",
+        "गच्छ",
+        "जम्बुक",
+        "त्वमपि",
+        "कञ्चिद्",
+        "गूढप्रदेशम्"
+      ]
+    },
+    {
+      "sanskrit": "यतो व्याघ्रमारीति या शास्त्रे श्रूयते तयाहं हन्तुमारब्धः परं गृहीतकरजीवितो नष्टः शीघ्रं तदग्रतः।",
+      "hindiTranslation": "क्योंकि जिसके बारे में शास्त्र में सुना जाता है कि वह 'बाघ मारने वाली' है, उसने मुझे मारना शुरू कर दिया था, परन्तु हथेली पर प्राण लेकर मैं उसके सामने से शीघ्र भाग आया हूँ।",
+      "englishTranslation": "Because the 'tiger-killer' who is heard of in the scriptures started to kill me, but taking my life in my hands, I quickly ran away from in front of her.",
+      "wordRefs": [
+        "यतो",
+        "व्याघ्रमारीति",
+        "या",
+        "शास्त्रे",
+        "श्रूयते",
+        "तयाहं",
+        "हन्तुमारब्धः",
+        "परं",
+        "गृहीतकरजीवितो",
+        "नष्टः",
+        "शीघ्रं",
+        "तदग्रतः"
+      ]
+    },
+    {
+      "sanskrit": "शृगालः- व्याघ्र ! त्वया महत्कौतुकम् आवेदितं यन्मानुषादपि बिभेषि?",
+      "hindiTranslation": "सियार: बाघ! तुमने बड़ी हैरानी की बात बताई है कि तुम मनुष्य से भी डरते हो?",
+      "englishTranslation": "Jackal: O tiger! You have told a matter of great surprise that you are afraid even of a human?",
+      "wordRefs": [
+        "शृगालः",
+        "व्याघ्र",
+        "त्वया",
+        "महत्कौतुकम्",
+        "आवेदितं",
+        "यन्मानुषादपि",
+        "बिभेषि"
+      ]
+    },
+    {
+      "sanskrit": "व्याघ्रः- प्रत्यक्षमेव मया सात्मपुत्रावेकैकशो मामत्तुं कलहायमानौ चपेटया प्रहरन्ती दृष्टा।",
+      "hindiTranslation": "बाघ: मैंने अपनी आँखों के सामने (प्रत्यक्ष) ही उसे अपने दोनों पुत्रों को, जो मुझे खाने के लिए एक-एक करके झगड़ा कर रहे थे, थप्पड़ मारते हुए देखा है।",
+      "englishTranslation": "Tiger: I have seen with my own eyes her slapping her two sons who were quarreling to eat me one by one.",
+      "wordRefs": [
+        "व्याघ्रः",
+        "प्रत्यक्षमेव",
+        "मया",
+        "सात्मपुत्रावेकैकशो",
+        "मामत्तुं",
+        "कलहायमानौ",
+        "चपेटया",
+        "प्रहरन्ती",
+        "दृष्टा"
+      ]
+    },
+    {
+      "sanskrit": "जम्बुकः- स्वामिन् ! यत्रास्ते सा धूर्ता तत्र गम्यताम्।",
+      "hindiTranslation": "सियार: स्वामी! जहाँ वह धूर्त स्त्री है, वहाँ चलिए।",
+      "englishTranslation": "Jackal: Master! Let us go there where that cunning woman is.",
+      "wordRefs": [
+        "जम्बुकः",
+        "स्वामिन्",
+        "यत्रास्ते",
+        "सा",
+        "धूर्ता",
+        "तत्र",
+        "गम्यताम्"
+      ]
+    },
+    {
+      "sanskrit": "व्याघ्र ! तव पुनः तत्र गतस्य सा सम्मुखमपीक्षते यदि, तर्हि त्वया अहं हन्तव्यः इति।",
+      "hindiTranslation": "हे बाघ! तुम्हारे फिर से वहाँ जाने पर यदि वह तुम्हारे सामने भी देखे (खड़ी रहे), तो तुम मुझे मार डालना।",
+      "englishTranslation": "O tiger! If, upon your going there again, she even looks at you face to face, then I am to be killed by you.",
+      "wordRefs": [
+        "व्याघ्र",
+        "तव",
+        "पुनः",
+        "तत्र",
+        "गतस्य",
+        "सा",
+        "सम्मुखमपीक्षते",
+        "यदि",
+        "तर्हि",
+        "त्वया",
+        "अहं",
+        "हन्तव्यः",
+        "इति"
+      ]
+    },
+    {
+      "sanskrit": "व्याघ्रः- शृगाल ! यदि त्वं मां मुक्त्वा यासि तदा वेलाप्यवेला स्यात्।",
+      "hindiTranslation": "बाघ: हे सियार! यदि तुम मुझे छोड़कर भाग जाओगे तो शर्त भी बिना शर्त (व्यर्थ) हो जाएगी।",
+      "englishTranslation": "Tiger: O jackal! If you leave me and go, then even the condition will become non-condition (invalid).",
+      "wordRefs": [
+        "व्याघ्रः",
+        "शृगाल",
+        "यदि",
+        "त्वं",
+        "मां",
+        "मुक्त्वा",
+        "यासि",
+        "तदा",
+        "वेलाप्यवेला",
+        "स्यात्"
+      ]
+    },
+    {
+      "sanskrit": "जम्बुकः- यदि एवं तर्हि मां निजगले बद्ध्वा चल सत्वरम्।",
+      "hindiTranslation": "सियार: यदि ऐसा है तो मुझे अपने गले में बाँधकर जल्दी चलो।",
+      "englishTranslation": "Jackal: If so, then tie me to your neck and let's go quickly.",
+      "wordRefs": [
+        "जम्बुकः",
+        "यदि",
+        "एवं",
+        "तर्हि",
+        "मां",
+        "निजगले",
+        "बद्ध्वा",
+        "चल",
+        "सत्वरम्"
+      ]
+    },
+    {
+      "sanskrit": "स व्याघ्रः तथा कृत्वा काननं ययौ।",
+      "hindiTranslation": "वह बाघ वैसा ही करके जंगल गया।",
+      "englishTranslation": "The tiger, having done so, went to the forest.",
+      "wordRefs": [
+        "स",
+        "व्याघ्रः",
+        "तथा",
+        "कृत्वा",
+        "काननं",
+        "ययौ"
+      ]
+    },
+    {
+      "sanskrit": "शृगालेन सहितं पुनरायान्तं व्याघ्रं दूरात् दृष्ट्वा बुद्धिमती चिन्तितवती-जम्बुककृतोत्साहाद् व्याघ्रात् कथं मुच्यताम् ?",
+      "hindiTranslation": "सियार के साथ बाघ को फिर से आते हुए दूर से देखकर बुद्धिमती ने सोचा- सियार द्वारा उत्साहित किए गए बाघ से कैसे बचा जाए?",
+      "englishTranslation": "Seeing the tiger coming again along with the jackal from afar, Buddhimati thought- how to escape from the tiger encouraged by the jackal?",
+      "wordRefs": [
+        "शृगालेन",
+        "सहितं",
+        "पुनरायान्तं",
+        "व्याघ्रं",
+        "दूरात्",
+        "दृष्ट्वा",
+        "बुद्धिमती",
+        "चिन्तितवती",
+        "जम्बुककृतोत्साहाद्",
+        "व्याघ्रात्",
+        "कथं",
+        "मुच्यताम्"
+      ]
+    },
+    {
+      "sanskrit": "परं प्रत्युत्पन्नमतिः सा जम्बुकमाक्षिपन्त्यङ्गुल्या तर्जयन्त्युवाच -",
+      "hindiTranslation": "लेकिन अपनी हाज़िरजवाबी (तीव्र बुद्धि) से उसने सियार पर आक्षेप (दोष) लगाते हुए उंगली से धमकाते हुए कहा-",
+      "englishTranslation": "But she, being quick-witted, accusing the jackal and threatening him with her finger, said-",
+      "wordRefs": [
+        "परं",
+        "प्रत्युत्पन्नमतिः",
+        "सा",
+        "जम्बुकमाक्षिपन्त्यङ्गुल्या",
+        "तर्जयन्त्युवाच"
+      ]
+    },
+    {
+      "sanskrit": "रे रे धूर्त त्वया दत्तं मह्यं व्याघ्रत्रयं पुरा। विश्वास्याद्यैकमानीय कथं यासि वदाधुना ॥",
+      "hindiTranslation": "रे रे धूर्त! तुमने पहले मुझे तीन बाघ दिए थे। आज विश्वास दिलाकर केवल एक ही लाकर कैसे जा रहे हो, अब बताओ।",
+      "englishTranslation": "O cunning one! You had previously given me three tigers. Having assured me, today bringing only one, how are you going, tell me now.",
+      "wordRefs": [
+        "रे",
+        "रे",
+        "धूर्त",
+        "त्वया",
+        "दत्तं",
+        "मह्यं",
+        "व्याघ्रत्रयं",
+        "पुरा",
+        "विश्वास्याद्यैकमानीय",
+        "कथं",
+        "यासि",
+        "वदाधुना"
+      ]
+    },
+    {
+      "sanskrit": "इत्युक्त्वा धाविता तूर्णं व्याघ्रमारी भयङ्करा। व्याघ्रोऽपि सहसा नष्टः गलबद्धशृगालकः ॥",
+      "hindiTranslation": "ऐसा कहकर वह भयंकर व्याघ्रमारी (बाघ मारने वाली) तेजी से दौड़ी। गले में बंधे सियार वाला बाघ भी अचानक भाग गया।",
+      "englishTranslation": "Saying this, the terrifying tiger-killer ran swiftly. The tiger, with the jackal tied to its neck, also suddenly fled.",
+      "wordRefs": [
+        "इत्युक्त्वा",
+        "धाविता",
+        "तूर्णं",
+        "व्याघ्रमारी",
+        "भयङ्करा",
+        "व्याघ्रोऽपि",
+        "सहसा",
+        "नष्टः",
+        "गलबद्धशृगालकः"
+      ]
+    },
+    {
+      "sanskrit": "एवं प्रकारेण बुद्धिमती व्याघ्रजाद् भयात् पुनरपि मुक्ताऽभवत्।",
+      "hindiTranslation": "इस प्रकार बुद्धिमती बाघ से उत्पन्न हुए डर से फिर से मुक्त हो गई।",
+      "englishTranslation": "In this way, Buddhimati was freed from the fear caused by the tiger once again.",
+      "wordRefs": [
+        "एवं",
+        "प्रकारेण",
+        "बुद्धिमती",
+        "व्याघ्रजाद्",
+        "भयात्",
+        "पुनरपि",
+        "मुक्ताऽभवत्"
+      ]
+    },
+    {
+      "sanskrit": "अत एव उच्यते- बुद्धिर्बलवती तन्वि सर्वकार्येषु सर्वदा ।।",
+      "hindiTranslation": "इसलिए कहा जाता है- हे कोमलांगी! सभी कार्यों में हमेशा बुद्धि ही बलवान होती है।",
+      "englishTranslation": "That is why it is said- O delicate woman! Intellect is always powerful in all tasks.",
+      "wordRefs": [
+        "अत",
+        "एव",
+        "उच्यते",
+        "बुद्धिर्बलवती",
+        "तन्वि",
+        "सर्वकार्येषु",
+        "सर्वदा"
+      ]
+    }
+  ]
+}

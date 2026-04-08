@@ -1,0 +1,595 @@
+{
+  "chapterNumber": 2,
+  "title": "स्वर्णकाकः",
+  "verses": [
+    {
+      "sanskrit": "द्वितीयः पाठः स्वर्णकाकः।",
+      "hindiTranslation": "दूसरा पाठ: सुनहरा कौवा।",
+      "englishTranslation": "Chapter Two: The Golden Crow.",
+      "wordRefs": [
+        "द्वितीयः",
+        "पाठः",
+        "स्वर्णकाकः"
+      ]
+    },
+    {
+      "sanskrit": "प्रस्तुतः पाठः श्रीपद्मशास्त्रिणा विरचितात् \"विश्वकथाशतकम्\" इति कथासङ्‌ग्रहात् गृहीतोऽस्ति।",
+      "hindiTranslation": "प्रस्तुत पाठ श्री पद्मशास्त्री द्वारा रचित \"विश्वकथाशतकम्\" नामक कथा-संग्रह से लिया गया है।",
+      "englishTranslation": "The present chapter is taken from the story collection named \"Vishwakatha-shatakam\" composed by Shri Padmashastri.",
+      "wordRefs": [
+        "प्रस्तुतः",
+        "पाठः",
+        "श्रीपद्मशास्त्रिणा",
+        "विरचितात्",
+        "विश्वकथाशतकम्",
+        "इति",
+        "कथासङ्ग्रहात्",
+        "गृहीतोऽस्ति"
+      ]
+    },
+    {
+      "sanskrit": "अत्र विविधराष्ट्रेषु व्याप्तानां शतं लोककथानां वर्णनं विद्यते।",
+      "hindiTranslation": "इसमें विभिन्न देशों में फैली हुई सौ लोककथाओं का वर्णन है।",
+      "englishTranslation": "Here, there is a description of a hundred folk tales spread across various nations.",
+      "wordRefs": [
+        "अत्र",
+        "विविधराष्ट्रेषु",
+        "व्याप्तानां",
+        "शतं",
+        "लोककथानां",
+        "वर्णनं",
+        "विद्यते"
+      ]
+    },
+    {
+      "sanskrit": "एषा कथा वर्म (म्याँमार) देशस्य श्रेष्ठा लोककथा अस्ति।",
+      "hindiTranslation": "यह कथा बर्मा देश की एक श्रेष्ठ लोककथा है।",
+      "englishTranslation": "This story is a superior folk tale of the Burmese nation.",
+      "wordRefs": [
+        "एषा",
+        "कथा",
+        "बर्मी-देशस्य",
+        "श्रेष्ठा",
+        "लोककथा",
+        "अस्ति"
+      ]
+    },
+    {
+      "sanskrit": "अस्यां कथायां लोभस्य दुष्परिणामः तथा च त्यागस्य सुपरिणामः स्वर्णपक्षकाकमाध्यमेन वर्णितोऽस्ति।",
+      "hindiTranslation": "इस कथा में लालच के बुरे परिणाम और त्याग के अच्छे परिणाम का वर्णन सोने के पंखों वाले कौवे के माध्यम से किया गया है।",
+      "englishTranslation": "In this story, the bad results of greed and the good results of sacrifice are described through the medium of a golden-winged crow.",
+      "wordRefs": [
+        "अस्यां",
+        "कथायां",
+        "लोभस्य",
+        "दुष्परिणामः",
+        "तथा",
+        "च",
+        "त्यागस्य",
+        "सुपरिणामः",
+        "स्वर्णपक्षकाकमाध्यमेन",
+        "वर्णितोऽस्ति"
+      ]
+    },
+    {
+      "sanskrit": "पुरा कस्मिंश्चिद् ग्रामे एका निर्धना वृद्धा स्त्री न्यवसत्।",
+      "hindiTranslation": "प्राचीन काल में किसी गाँव में एक गरीब बूढ़ी औरत रहती थी।",
+      "englishTranslation": "Long ago, in a certain village, lived a poor old woman.",
+      "wordRefs": [
+        "पुरा",
+        "कस्मिंश्चिद्",
+        "ग्रामे",
+        "एका",
+        "निधना",
+        "वृद्धा",
+        "स्त्री",
+        "न्यवसत्"
+      ]
+    },
+    {
+      "sanskrit": "तस्याः च एका दुहिता विनम्रा मनोहरा चासीत्।",
+      "hindiTranslation": "उसकी एक बेटी विनम्र और सुंदर थी।",
+      "englishTranslation": "She had a daughter who was humble and beautiful.",
+      "wordRefs": [
+        "तस्याः",
+        "च",
+        "एका",
+        "दुहिता",
+        "विनम्रा",
+        "मनोहरा",
+        "चासीत्"
+      ]
+    },
+    {
+      "sanskrit": "एकदा माता स्थाल्यां तण्डुलान् निक्षिप्य पुत्रीम् आदिशत्।",
+      "hindiTranslation": "एक बार माता ने थाली में चावल रखकर पुत्री को आदेश दिया।",
+      "englishTranslation": "Once the mother, having placed rice in a plate, ordered the daughter.",
+      "wordRefs": [
+        "एकदा",
+        "माता",
+        "स्थाल्यां",
+        "तण्डुलान्",
+        "निक्षिप्य",
+        "पुत्रीमादिदेश"
+      ]
+    },
+    {
+      "sanskrit": "\"सूर्यातपे तण्डुलान् खगेभ्यो रक्ष।\"",
+      "hindiTranslation": "\"धूप में चावलों की पक्षियों से रक्षा करो।\"",
+      "englishTranslation": "\"Protect the rice from the birds in the sunshine.\"",
+      "wordRefs": [
+        "सूर्यातपे",
+        "तण्डुलान्",
+        "खगेभ्यो",
+        "रक्ष"
+      ]
+    },
+    {
+      "sanskrit": "किञ्चित् कालादनन्तरम् एको विचित्रः काकः समुड्डीय तस्याः समीपम् आगच्छत्।",
+      "hindiTranslation": "कुछ समय बाद, एक विचित्र कौवा उड़कर उसके पास आया।",
+      "englishTranslation": "After some time, a strange crow flew up and came near her.",
+      "wordRefs": [
+        "किञ्चित्",
+        "कालादनन्तरम्",
+        "एको",
+        "विचित्रः",
+        "काकः",
+        "समुड्डीय",
+        "तस्याः",
+        "समीपम्",
+        "आगच्छत्"
+      ]
+    },
+    {
+      "sanskrit": "नैतादृशः स्वर्णपक्षो रजचञ्चुः स्वर्णकाकस्तया पूर्वं दृष्टः।",
+      "hindiTranslation": "ऐसा सोने के पंख वाला और चाँदी की चोंच वाला सुनहरा कौवा उसने पहले नहीं देखा था।",
+      "englishTranslation": "A golden-winged, silver-beaked golden crow like this had never been seen by her before.",
+      "wordRefs": [
+        "नैतादृशः",
+        "स्वर्णपक्षो",
+        "रजचञ्चुः",
+        "स्वर्णकाकस्तया",
+        "पूर्वं",
+        "दृष्टः"
+      ]
+    },
+    {
+      "sanskrit": "तं तण्डुलान् खादन्तं हसन्तञ्च विलोक्य बालिका रोदितुमारब्धा।",
+      "hindiTranslation": "उसे चावलों को खाते हुए और हँसते हुए देखकर बालिका ने रोना शुरू कर दिया।",
+      "englishTranslation": "Seeing him eating the rice and laughing, the girl began to cry.",
+      "wordRefs": [
+        "तं",
+        "तण्डुलान्",
+        "खादन्तं",
+        "हसन्तञ्च",
+        "विलोक्",
+        "रोदितुमारब्धा"
+      ]
+    },
+    {
+      "sanskrit": "तं निवारयन्ती सा प्रार्थयत्- \"तण्डुलान् मा भक्षय।\"",
+      "hindiTranslation": "उसे रोकती हुई उसने प्रार्थना की- \"चावलों को मत खाओ।\"",
+      "englishTranslation": "Stopping him, she requested- \"Do not eat the rice.\"",
+      "wordRefs": [
+        "तं",
+        "निवारयन्ती",
+        "सा",
+        "प्रार्थयत्",
+        "तण्डुलान्",
+        "मा",
+        "भक्षय"
+      ]
+    },
+    {
+      "sanskrit": "\"मदीया माता अतीव निर्धना वर्तते।\"",
+      "hindiTranslation": "\"मेरी माँ बहुत गरीब है।\"",
+      "englishTranslation": "\"My mother is very poor.\"",
+      "wordRefs": [
+        "मदीया",
+        "माता",
+        "अतीव",
+        "निर्धना",
+        "वर्तते"
+      ]
+    },
+    {
+      "sanskrit": "स्वर्णपक्षः काकः प्रोवाच- \"मा शुचः। सूर्योदयात्प्राग् ग्रामाद्बहिः पिप्पलवृक्षमनु त्वया आगन्तव्यम्। अहं तुभ्यं तण्डुलमूल्यं दास्यामि।\"",
+      "hindiTranslation": "सोने के पंख वाले कौवे ने कहा- \"दुखी मत हो। सूर्योदय से पहले गाँव के बाहर पीपल के पेड़ के पीछे तुम्हें आना चाहिए। मैं तुम्हें चावलों का मूल्य दूँगा।\"",
+      "englishTranslation": "The golden-winged crow said- \"Do not grieve. You should come to the peepal tree outside the village before sunrise. I will give you the price of the rice.\"",
+      "wordRefs": [
+        "स्वर्णपक्षः",
+        "काकः",
+        "प्रोवाच-",
+        "मा",
+        "शुचः",
+        "सूर्योदयात्प्राग्",
+        "ग्रामाद्बहिः",
+        "पिप्पलवृक्षमनु",
+        "त्वया",
+        "आगन्तव्यम्",
+        "अहं",
+        "तुभ्यं",
+        "तण्डुलमूल्यं",
+        "दास्यामि"
+      ]
+    },
+    {
+      "sanskrit": "प्रहर्षिता बालिका निद्रामपि न लेभे।",
+      "hindiTranslation": "खुश हुई बालिका को नींद भी नहीं आई।",
+      "englishTranslation": "The delighted girl did not even get sleep.",
+      "wordRefs": [
+        "प्रहर्षिता",
+        "निद्रामपि",
+        "न",
+        "लेभे"
+      ]
+    },
+    {
+      "sanskrit": "सूर्योदयात्पूर्वमेव सा तत्रोपस्थिता।",
+      "hindiTranslation": "सूर्योदय से पहले ही वह वहाँ पहुँच गई।",
+      "englishTranslation": "Even before sunrise she arrived there.",
+      "wordRefs": [
+        "सूर्योदयात्पूर्वमेव",
+        "सा",
+        "तत्रोपस्थिता"
+      ]
+    },
+    {
+      "sanskrit": "वृक्षस्योपरि विलोक्य सा च आश्चर्यचकिता सञ्जाता यत् तत्र स्वर्णमयः प्रासादो वर्तते।",
+      "hindiTranslation": "पेड़ के ऊपर देखकर वह हैरान हो गई कि वहाँ सोने का महल है।",
+      "englishTranslation": "Looking on top of the tree, she became surprised that there was a golden palace.",
+      "wordRefs": [
+        "वृक्षस्योपरि",
+        "विलोक्",
+        "सा",
+        "च",
+        "आश्चर्यचकिता",
+        "सञ्जाता",
+        "यत्",
+        "तत्र",
+        "स्वर्णमयः",
+        "प्रासादो",
+        "वर्तते"
+      ]
+    },
+    {
+      "sanskrit": "यदा काकः शयित्वा प्रबुद्धस्तदा तेन स्वर्णगवाक्षात्कथितम् \"हंहो बाले! त्वमागता, तिष्ठ, अहं त्वत्कृते सोपानमुत्तारयामि, तत्कथय स्वर्णमयं रजतमयं ताम्रमयं वा?\"",
+      "hindiTranslation": "जब कौवा सोकर जागा, तब उसने सोने की खिड़की से कहा- \"अरे ओ लड़की! तुम आ गई? रुको, मैं तुम्हारे लिए सीढ़ी उतारता हूँ, तो बताओ- सोने की, चाँदी की या ताँबे की?\"",
+      "englishTranslation": "When the crow woke up from sleep, he said through the golden window— \"O girl! You have arrived? Wait, I will lower a ladder for you; so tell me, (should it be) made of gold, silver, or copper?\"",
+      "wordRefs": [
+        "यदा",
+        "काकः",
+        "शयित्वा",
+        "प्रबुद्धस्तदा",
+        "तेन",
+        "स्वर्णगवाक्षात्कथितम्",
+        "हंहो",
+        "बाले",
+        "त्वमागता",
+        "तिष्ठ",
+        "अहं",
+        "त्वत्कृते",
+        "सोपानमुत्तारयामि",
+        "तत्कथय",
+        "स्वर्णमयं",
+        "रजतमयं",
+        "ताम्र्मयं",
+        "वा"
+      ]
+    },
+    {
+      "sanskrit": "कन्या अवदत् \"अहं निर्धनमातुः दुहिता अस्मि। ताम्रसोपानेनैव आगमिष्यामि।\"",
+      "hindiTranslation": "कन्या ने कहा- 'मैं गरीब माँ की बेटी हूँ। ताँबे की सीढ़ी से ही आ जाऊँगी।'",
+      "englishTranslation": "The girl replied— 'I am the daughter of a poor mother. I will come by the copper ladder only.'",
+      "wordRefs": [
+        "कन्यया",
+        "प्रोक्तम्",
+        "अहं",
+        "निर्धनमातुः",
+        "दुहिता",
+        "अस्मि",
+        "ताम्रसोपानेनैव",
+        "आगमिष्यामि"
+      ]
+    },
+    {
+      "sanskrit": "परं स्वर्णसोपानेन सा स्वर्णभवनम् आरोहत्।",
+      "hindiTranslation": "लेकिन सोने की सीढ़ी से वह सोने के महल में पहुँची।",
+      "englishTranslation": "But she reached the golden palace through a golden ladder.",
+      "wordRefs": [
+        "परं",
+        "स्वर्णसोपानेन",
+        "सा",
+        "स्वर्णभवनम्",
+        "आरोहत्"
+      ]
+    },
+    {
+      "sanskrit": "चिरकालं भवने चित्रविचित्रवस्तूनि सज्जितानि दृष्ट्वा सा विस्मयं गता।",
+      "hindiTranslation": "बहुत देर तक महल में अद्भुत वस्तुओं को सजा हुआ देखकर वह हैरान हो गई।",
+      "englishTranslation": "Seeing various wonderful things decorated in the palace for a long time, she was struck with wonder.",
+      "wordRefs": [
+        "चिरकालं",
+        "भवने",
+        "चित्रविचित्रवस्तूनि",
+        "सज्जितानि",
+        "दृष्ट्वा",
+        "सा",
+        "विस्मयं",
+        "गता"
+      ]
+    },
+    {
+      "sanskrit": "श्रान्तां तां विलोक्य काकः प्राह- 'पूर्वं लघुप्रतराशः क्रियताम्- वद त्वं स्वर्णस्थाल्यां भोजनं करिष्यसि?'",
+      "hindiTranslation": "उसे थकी हुई देखकर कौवे ने कहा- 'पहले थोड़ा नाश्ता कर लीजिए- बताओ क्या तुम सोने की थाली में भोजन करोगी?'",
+      "englishTranslation": "Seeing her tired, the crow said— 'First, have some breakfast— tell me, will you eat in a golden plate?'",
+      "wordRefs": [
+        "श्रान्तां",
+        "तां",
+        "वलोक्य",
+        "काकः",
+        "प्राह",
+        "पूर्वं",
+        "लघुप्रतराशः",
+        "क्रियताम्",
+        "वद",
+        "त्वं",
+        "स्वर्णस्थाल्यां",
+        "भोजनं",
+        "करिष्यसि"
+      ]
+    },
+    {
+      "sanskrit": "बालिका व्याजहार- 'ताम्रस्थाल्यामेवाहं निर्धना भोजनं करिष्यामि।'",
+      "hindiTranslation": "बालिका ने कहा- 'मैं गरीब ताँबे की थाली में ही भोजन करूँगी।'",
+      "englishTranslation": "The girl replied— 'I, being poor, will eat in the copper plate itself.'",
+      "wordRefs": [
+        "बालिका",
+        "व्याजहार",
+        "ताम्रस्थाल्यामेवाहं",
+        "निर्धना",
+        "भोजनं",
+        "करिष्यामि"
+      ]
+    },
+    {
+      "sanskrit": "तदा सा कन्या च आश्चर्यचकिता सञ्जाता यदा स्वर्णकाकेन स्वर्णस्थाल्यां भोजनं परिवेषितम्।",
+      "hindiTranslation": "तब वह कन्या और भी आश्चर्यचकित हो गई जब सोने के कौवे ने सोने की थाली में भोजन परोसा।",
+      "englishTranslation": "Then the girl was even more surprised when the golden crow served the meal in a golden plate.",
+      "wordRefs": [
+        "तदा",
+        "सा",
+        "कन्या",
+        "च",
+        "आश्चर्यचकिता",
+        "सञ्जाता",
+        "यदा",
+        "स्वर्णकाकेन",
+        "स्वर्णस्थाल्यां",
+        "भोजनं",
+        "परिवेषितम्"
+      ]
+    },
+    {
+      "sanskrit": "काकोऽब्रवीत्- 'बालिके! अहं इच्छामि यत् त्वं सर्वदा अत्रैव तिष्ठ, परं तव माता तु एकाकिनी वर्तते, अतः त्वं शीघ्रमेव स्वगृहं गच्छ।'",
+      "hindiTranslation": "कौवे ने कहा- 'बालिका! मैं चाहता हूँ कि तुम हमेशा यहीं रहो, लेकिन तुम्हारी माँ अकेली है, इसलिए तुम जल्दी घर जाओ।'",
+      "englishTranslation": "The crow said— 'O girl! I wish that you always stay here, but your mother is alone, so you go home quickly.'",
+      "wordRefs": [
+        "काकोऽब्रवीत्",
+        "बालिके",
+        "अहं",
+        "इच्छामि",
+        "यत्",
+        "त्वं",
+        "सर्वदा",
+        "अत्रैव",
+        "तिष्ठ",
+        "परं",
+        "तव",
+        "माता",
+        "तु",
+        "एकाकिनी",
+        "वर्तते",
+        "अतः",
+        "त्वं",
+        "शीघ्रमेव",
+        "स्वगृहं",
+        "गच्छ"
+      ]
+    },
+    {
+      "sanskrit": "इत्युक्त्वा काकः कक्ष्याभ्यन्तरात् तिस्रो मञ्जूषा निस्सार्य तां प्रत्यवदत् 'बालिके! यथेच्छं गृहाण मञ्जूषामेकाम्'।",
+      "hindiTranslation": "ऐसा कहकर कौवे ने कमरे के अन्दर से तीन सन्दूकें निकालकर उसे कहा- 'बालिका! अपनी इच्छानुसार कोई एक सन्दूक ले लो'।",
+      "englishTranslation": "Saying this, the crow took out three boxes from inside the room and said to her— 'O girl! Take one box as you wish.'",
+      "wordRefs": [
+        "इत्युक्त्वा",
+        "काकः",
+        "कक्ष्याभ्यन्तरात्",
+        "तिस्रो",
+        "मञ्जूषा",
+        "निस्सार्य",
+        "तां",
+        "प्रत्यवदत्",
+        "बालिके",
+        "यथेच्छं",
+        "गृहाण",
+        "मञ्जूषामेकाम्"
+      ]
+    },
+    {
+      "sanskrit": "गृहमागत्य तया मञ्जूषा समुद्घाटिता। तस्यां महार्हाणि हीरकाणि विलोक्य सा प्रहर्षिता तद्दिनात् धनिका च सञ्जाता।",
+      "hindiTranslation": "घर आकर उसने सन्दूक खोला। उसमें बहुमूल्य हीरे देखकर वह बहुत खुश हुई और उस दिन से अमीर हो गई।",
+      "englishTranslation": "Coming home, she opened the box. Seeing precious diamonds in it, she was delighted and became wealthy from that day on.",
+      "wordRefs": [
+        "गृहमागत्य",
+        "तया",
+        "मञ्जूषा",
+        "समुद्घाटिता",
+        "तस्यां",
+        "महार्हाणि",
+        "हीरकाणि",
+        "विलोक्य",
+        "सा",
+        "प्रहर्षिता",
+        "तद्दिनात्",
+        "धनिका",
+        "च",
+        "सञ्जाता"
+      ]
+    },
+    {
+      "sanskrit": "तस्मिन्नेव ग्रामे एका अपरा लुब्धा वृद्धा न्यवसत्। तस्या अपि एका पुत्री आसीत्।",
+      "hindiTranslation": "उसी गाँव में एक दूसरी लालची बुढ़िया रहती थी। उसकी भी एक बेटी थी।",
+      "englishTranslation": "In that very village, there lived another greedy old woman. She too had a daughter.",
+      "wordRefs": [
+        "तस्मिन्नेव",
+        "ग्रामे",
+        "एका",
+        "अपरा",
+        "लुब्धा",
+        "वृद्धा",
+        "न्यवसत्",
+        "तस्याः",
+        "अपि",
+        "एका",
+        "पुत्री",
+        "आसीत्"
+      ]
+    },
+    {
+      "sanskrit": "ईर्ष्या सा तस्य स्वर्णकाकस्य रहस्यं ज्ञातवती। सूर्यातपे तण्डुलान् निक्षिप्य तयापि स्वसुता रक्षार्थं नियुक्ता।",
+      "hindiTranslation": "ईर्ष्या के कारण उसने उस सोने के कौवे का रहस्य जान लिया। धूप में चावलों को रखकर उसने भी अपनी बेटी को रक्षा के लिए नियुक्त किया।",
+      "englishTranslation": "Out of envy, she learned the secret of the golden crow. Placing rice in the sun, she also appointed her daughter for its protection.",
+      "wordRefs": [
+        "ईर्ष्या",
+        "सा",
+        "तस्य",
+        "स्वर्णकाकस्य",
+        "रहस्यं",
+        "ज्ञातवती",
+        "सूर्यातपे",
+        "तण्डुलान्",
+        "निक्षिप्य",
+        "तयापि",
+        "स्वसुता",
+        "रक्षार्थं",
+        "नियुक्ता"
+      ]
+    },
+    {
+      "sanskrit": "तथैव स्वर्णपक्षः काकः तण्डुलान् भक्षयन् तामपि तत्रैवाकारयत्।",
+      "hindiTranslation": "वैसे ही सोने के पंखों वाले कौवे ने चावल खाते हुए उसे भी वहीं बुलाया।",
+      "englishTranslation": "In the same way, the golden-winged crow, while eating the rice, called her there too.",
+      "wordRefs": [
+        "तथैव",
+        "स्वर्णपक्षः",
+        "काकः",
+        "तण्डुलान्",
+        "भक्षयन्",
+        "तामपि",
+        "तत्रैवाकारयत्"
+      ]
+    },
+    {
+      "sanskrit": "प्रातस्तत्र गत्वा सा काकं निर्भर्त्सयन्ती प्रावोचत्- 'भो नीचकाक! अहमागता, मह्यं तण्डुलमूल्यं प्रयच्छ'।",
+      "hindiTranslation": "सुबह वहाँ जाकर वह कौवे की निंदा करती हुई बोली- 'ओ नीच कौवे! मैं आ गई हूँ, मुझे चावलों की कीमत दो'।",
+      "englishTranslation": "Going there in the morning, she spoke insulting the crow— 'O base crow! I have arrived, give me the price of the rice.'",
+      "wordRefs": [
+        "प्रातस्तत्र",
+        "गत्वा",
+        "सा",
+        "काकं",
+        "निर्भर्त्सयन्ती",
+        "प्रावोचत्",
+        "भो",
+        "नीचकाक",
+        "अहमागता",
+        "मह्यं",
+        "तण्डुलमूल्यं",
+        "प्रयच्छ"
+      ]
+    },
+    {
+      "sanskrit": "काकोऽब्रवीत्- 'अहं त्वत्कृते सोपानमुत्तारयामि, तत्कथय स्वर्णमयं रजतमयं ताम्रमयं वा?'",
+      "hindiTranslation": "कौवे ने कहा- 'मैं तुम्हारे लिए सीढ़ी उतारता हूँ, तो बताओ- सोने की, चाँदी की या ताँबे की?'",
+      "englishTranslation": "The crow said— 'I will lower a ladder for you; so tell me, (should it be) made of gold, silver, or copper?'",
+      "wordRefs": [
+        "काकोऽब्रवीत्",
+        "अहं",
+        "त्वत्कृते",
+        "सोपानमुत्तारयामि",
+        "तत्कथय",
+        "स्वर्णमयं",
+        "रजतमयं",
+        "ताम्र्मयं",
+        "वा"
+      ]
+    },
+    {
+      "sanskrit": "गर्वितया बालिकया प्रोक्तम्- 'स्वर्णमयेन सोपानेन अहमागच्छामि'।",
+      "hindiTranslation": "घमंडी बालिका ने कहा- 'मैं सोने की सीढ़ी से ही आऊँगी'।",
+      "englishTranslation": "The proud girl said— 'I will come by a golden ladder.'",
+      "wordRefs": [
+        "गर्वितया",
+        "बालिकया",
+        "प्रोक्तम्",
+        "स्वर्णमयेन",
+        "सोपानेन",
+        "अहमागच्छामि"
+      ]
+    },
+    {
+      "sanskrit": "परं स्वर्णकाकः तत्कृते ताम्रमयं सोपानमेव प्रायच्छत्। भोजनमपि ताम्रस्थाल्यामेव अकारयत्।",
+      "hindiTranslation": "लेकिन सोने के कौवे ने उसके लिए ताँबे की सीढ़ी ही दी। भोजन भी ताँबे की थाली में ही करवाया।",
+      "englishTranslation": "But the golden crow gave her a copper ladder only. He served the food also in a copper plate only.",
+      "wordRefs": [
+        "परं",
+        "स्वर्णकाकः",
+        "तत्कृते",
+        "ताम्र्मयं",
+        "सोपानमेव",
+        "प्रायच्छत्",
+        "भोजनमपि",
+        "ताम्रस्थाल्यामेव",
+        "अकारयत्"
+      ]
+    },
+    {
+      "sanskrit": "प्रतिनिवृत्तिकाले स्वर्णकाकेन कक्ष्याभ्यन्तरात् तिस्रो मञ्जूषास्तत्पुरः समुत्क्षिप्ताः।",
+      "hindiTranslation": "लौटते समय सोने के कौवे ने कमरे के अन्दर से तीन सन्दूकें उसके सामने रख दीं।",
+      "englishTranslation": "At the time of return, the golden crow threw three boxes before her from inside the room.",
+      "wordRefs": [
+        "प्रतिनिवृत्तिकाले",
+        "स्वर्णकाकेन",
+        "कक्ष्याभ्यन्तरात्",
+        "तिस्रो",
+        "मञ्जूषास्तत्पुरः",
+        "समुत्क्षिप्ताः"
+      ]
+    },
+    {
+      "sanskrit": "लोभाविष्टा सा बृहत्तमां मञ्जूषां गृहीतवती। गृहमागत्य सा मञ्जूषां समुद्घाटयति, तस्यां भीष्मः कृष्णसर्पो विलोकितः। लुब्धया बालिकया लोभस्य फलं प्राप्तम्। तदनन्तरं सा लोभं पर्यत्यजत्।",
+      "hindiTranslation": "लालच के वश में होकर उसने सबसे बड़ी सन्दूक ली। घर आकर वह सन्दूक खोलती है, उसमें भयंकर काला साँप देखा गया। लालची बालिका को लालच का फल मिल गया। उसके बाद उसने लालच छोड़ दिया।",
+      "englishTranslation": "Driven by greed, she took the largest box. Arriving home, she opened the box, and in it, a fearsome black snake was seen. The greedy girl received the fruit of her greed. After that, she gave up greed.",
+      "wordRefs": [
+        "लोभाविष्टा",
+        "बृहत्तमां",
+        "गृहीतवती",
+        "गृहमागत्य",
+        "समुद्घाटयति",
+        "भीष्मः",
+        "कृष्णसर्पो",
+        "विलोकितः",
+        "लुब्धया",
+        "बालिकया",
+        "लोभस्य",
+        "फलं",
+        "प्राप्तम्",
+        "तदनन्तरं",
+        "सा",
+        "लोभं",
+        "पर्यत्यजत्"
+      ]
+    }
+  ]
+}
